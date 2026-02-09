@@ -61,4 +61,5 @@ Cette fonction prend une chaîne de format ainsi qu’un nombre variable d’arg
 ## 🫐 Auteur
 
 * Océane (ocviller)
+* Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
